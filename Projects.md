@@ -1,0 +1,2 @@
+- Spiking Neural Networks
+- Heuristically Optimal Path Scanning (HOPS)
