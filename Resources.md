@@ -6,5 +6,8 @@
 - [The Data Science Lifecycle Process](https://github.com/dslp/dslp)
 - [Comparing Git Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
 
+## History
+- [ML in Research: TensorFlow vs PyTorch](https://www.assemblyai.com/blog/pytorch-vs-tensorflow-in-2023)
+
 ## Workstation Setup
 - [How To Create RAID Arrays with mdadm on Ubuntu 22.04](https://www.digitalocean.com/community/tutorials/how-to-create-raid-arrays-with-mdadm-on-ubuntu-22-04)
